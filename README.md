@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Mohammad Ninad Mahmud Nobo
+# 👋 Assalamu Alaikum, I’m Mohammad Ninad Mahmud Nobo
 
 > 🎓 Lecturer at Daffodil International University | B.Sc. in CSE, BUET  
 > 🚀 AI Software Engineer @ Saturn R&D | Co-Founder @ NEVOLYN | LLM Systems • Full-Stack • Applied AI
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
   </a>
   <a href="https://nevolyn.com/">
-    <img src="https://img.shields.io/badge/NEVOLYN-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/NEVOLYN-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
@@ -49,29 +49,64 @@
 
 ## 🏢 Professional Work
 
-### 🎓 Daffodil International University (DIU)
-**Lecturer**, Department of Information and Communication Engineering (ICE) · *January 2027 – Present*
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🎓 Daffodil International University (DIU)</h3>
+      <b>Lecturer</b> · Department of Information and Communication Engineering (ICE)
+    </td>
+    <td align="right" valign="top" nowrap><i>Jan 2027 – Present</i></td>
+  </tr>
+</table>
 
-### 🔬 [Saturn R&D](https://github.com/Saturn-RnD)
-**AI Software Engineer (Part-time)**, Saturn Textiles Limited, Department of Research and Development · *July 2026 – Present*
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🔬 <a href="https://github.com/Saturn-RnD">Saturn R&amp;D</a></h3>
+      <b>AI Software Engineer (Part-time)</b> · Saturn Textiles Limited, Research and Development
+    </td>
+    <td align="right" valign="top" nowrap><i>Jul 2026 – Present</i></td>
+  </tr>
+</table>
 
 → Developed full-stack applications with Next.js, React and Spring Boot, including HR and administrative systems  
 → Implemented application processing, inquiry management, automated email notifications and CI/CD with GitHub Actions  
 → Developing fabric defect detection and automated 4-point quality scoring, with report generation and annotated videos  
 
-### 🚀 [NEVOLYN](https://nevolyn.com/)
-**Co-Founder** · *September 2026 – Present*
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🚀 <a href="https://nevolyn.com/">NEVOLYN</a></h3>
+      <b>Co-Founder</b>
+    </td>
+    <td align="right" valign="top" nowrap><i>Sep 2026 – Present</i></td>
+  </tr>
+</table>
 
 → Leading the company’s strategy and project delivery in AI, software, web and industrial automation solutions  
 
-### 🤖 [FABINS Automation](https://github.com/FABINS-Automation) · [Website](https://fabins.nevolyn.com/)
-AI-powered textile inspection and industrial automation, built at NEVOLYN.
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🤖 <a href="https://github.com/FABINS-Automation">FABINS Automation</a></h3>
+      AI-powered textile inspection and industrial automation, built at NEVOLYN · <a href="https://fabins.nevolyn.com/">Website</a>
+    </td>
+    <td align="right" valign="top" nowrap><i>NEVOLYN Product</i></td>
+  </tr>
+</table>
 
 → Developing intelligent fabric inspection and computer-vision systems  
 → Building the software ecosystem, from ML models to production-ready platforms  
 
-### 🔥 [WINGS IRIIC](https://wingsiriic.com.bd/)
-**Instructor**, Wings Institute of Research, Innovation, Incubation and Commercialization · *November 2026 – Present*
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🔥 <a href="https://wingsiriic.com.bd/">WINGS IRIIC</a></h3>
+      <b>Instructor</b> · Wings Institute of Research, Innovation, Incubation and Commercialization
+    </td>
+    <td align="right" valign="top" nowrap><i>Nov 2026 – Present</i></td>
+  </tr>
+</table>
 
 → Contributing to research and development of a firefighting robot through engineering and technology integration  
 
