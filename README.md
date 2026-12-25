@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Mohammad Ninad Mahmud Nobo
 
-> 🎓 CSE Undergraduate at BUET | AI Systems • Full-Stack • Backend  
-> 🚀 Building LLM-powered systems, real-time platforms, and applied AI
+> 🎓 Lecturer at Daffodil International University | B.Sc. in CSE, BUET  
+> 🚀 AI Software Engineer @ Saturn R&D | Co-Founder @ NEVOLYN | LLM Systems • Full-Stack • Applied AI
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mninadmnobo&label=Profile%20views&color=2563EB&style=flat" />
@@ -9,7 +9,7 @@
 </p>
 
 ---
-  
+
 ## 🔗 Links & Profiles
 
 <p align="left">
@@ -22,88 +22,105 @@
   <a href="https://scholar.google.com/citations?user=y5-A2oAAAAAJ&hl=en&oi=ao">
     <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
   </a>
+  <a href="https://nevolyn.com/">
+    <img src="https://img.shields.io/badge/NEVOLYN-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 ## 🧠 About Me
 
-- 🎓 CSE undergraduate at BUET  
-- ⚙️ Backend systems, scalable APIs, full-stack engineering  
-- 🧠 Research: LLM-based testing, medical AI  
-- 🚀 Build end-to-end systems from design → deployment  
+- 🎓 B.Sc. in Computer Science and Engineering, BUET (2022 – 2026)  
+- 👨‍🏫 Lecturer, Department of ICE, Daffodil International University  
+- 🏭 AI Software Engineer (Part-time), Saturn Textiles Limited, R&D  
+- 🚀 Co-Founder of NEVOLYN, building AI, software and industrial automation solutions  
+- 🧪 Research: LLM-based software testing, medical AI, applied machine learning  
 
 ---
 
 ## ⚡ What I Do
 
-- Build scalable full-stack systems  
-- Develop AI-powered applications  
-- Integrate ML into production systems  
-
----
+- Build production-grade full-stack systems, from design to deployment  
+- Develop LLM-powered and multi-agent AI applications  
+- Bring computer vision and deep learning into industrial production  
 
 ---
 
 ## 🏢 Professional Work
 
+### 🎓 Daffodil International University (DIU)
+**Lecturer**, Department of Information and Communication Engineering (ICE) · *January 2027 – Present*
+
 ### 🔬 [Saturn R&D](https://github.com/Saturn-RnD)
-Research and development in AI-driven systems, smart textile automation, and advanced industrial technologies.
+**AI Software Engineer (Part-time)**, Saturn Textiles Limited, Department of Research and Development · *July 2026 – Present*
 
-→ Building and deploying full-stack systems for industrial R&D  
-→ Working across AI, backend engineering, automation, and production systems
+→ Developed full-stack applications with Next.js, React and Spring Boot, including HR and administrative systems  
+→ Implemented application processing, inquiry management, automated email notifications and CI/CD with GitHub Actions  
+→ Developing fabric defect detection and automated 4-point quality scoring, with report generation and annotated videos  
 
-### 🤖 [FABINS Automation](https://github.com/FABINS-Automation)
-AI-powered textile inspection and industrial automation.
+### 🚀 [NEVOLYN](https://nevolyn.com/)
+**Co-Founder** · *September 2026 – Present*
+
+→ Leading the company’s strategy and project delivery in AI, software, web and industrial automation solutions  
+
+### 🤖 [FABINS Automation](https://github.com/FABINS-Automation) · [Website](https://fabins.nevolyn.com/)
+AI-powered textile inspection and industrial automation, built at NEVOLYN.
 
 → Developing intelligent fabric inspection and computer-vision systems  
-→ Building the software ecosystem from ML models to production-ready platforms
+→ Building the software ecosystem, from ML models to production-ready platforms  
+
+### 🔥 [WINGS IRIIC](https://wingsiriic.com.bd/)
+**Instructor**, Wings Institute of Research, Innovation, Incubation and Commercialization · *November 2026 – Present*
+
+→ Contributing to research and development of a firefighting robot through engineering and technology integration  
 
 ---
 
 ## 🧪 Research & Thesis
 
-### 🧠 [Web Testing Using Large Language Models](https://github.com/mninadmnobo/Test-Case-Generator)  
+### 🩺 [MedCAR: Conflict-Aware Multi-Agent Reasoning for Multimodal Clinical AI](https://github.com/mninadmnobo/MedCAR) · [Paper](https://openreview.net/forum?id=zdca7XqEnT)
+**NeurIPS 2026 Workshops:** Main Track at GenAI4Health · Poster at WMHS  
+→ Conflict-aware multi-agent reasoning that detects and resolves contradictory model outputs in clinical AI  
+→ 79.0% conflict detection accuracy on the 503-case ChestAgentBench-X benchmark through trust calibration  
+
+### 🧠 [AutoTestGenX: Multi-Agent LLM Framework for End-to-End Web Testing](https://github.com/mninadmnobo/Test-Case-Generator)
 (Undergraduate Thesis)  
-→ LLM-based pipeline for automated web test generation and validation  
-→ Dataset creation and evaluation for robustness and coverage  
+→ Multi-agent framework that generates and executes web tests from natural-language requirements  
+→ Built benchmark datasets and evaluated against ground-truth suites: 84.0% coverage and 90% error detection  
 
-### 🩺 [MedCAR - Conflict Aware Reasoning for Multimodal Clinical AI](https://github.com/mninadmnobo/MedCAR) (Under Review)  
-→ Conflict-aware medical reasoning system for chest X-ray analysis  
-→ Multi-model inference with confidence-calibrated decision making  
-
-### 🎙️ [Bengali-Loop - Community Benchmarks for Long-Form Bangla ASR and Speaker Diarization](https://arxiv.org/abs/2602.14291)  (arXiv:2602.14291)  
-→ Community benchmark for long-form Bangla automatic speech recognition and speaker diarization
+### 🎙️ [Bengali-Loop: Community Benchmarks for Long-Form Bangla ASR and Speaker Diarization](https://arxiv.org/abs/2602.14291) (arXiv:2602.14291)
+→ Annotated long-form Bangla audio for automatic speech recognition and speaker diarization benchmarks  
 
 ---
 
 ## 🚀 Projects
 
-### 🧠 [MindTrace](https://github.com/mninadmnobo/MindTrace)  
-AI-powered dementia care platform with real-time caregiver support  
-→ Full-stack system using Spring Boot, PostgreSQL, Redis  
-→ Enables real-time monitoring and coordinated care workflows  
+### 🧠 [MindTrace](https://github.com/mninadmnobo/MindTrace)
+AI-powered dementia care application for patients and caregivers  
+→ Android app in Kotlin with Spring AI for personalized assistance and caregiver support  
+→ Spring Boot backend with PostgreSQL, Redis, Firebase, Docker and Azure  
 
-### 🐄 [Gemma VetCare](https://github.com/mninadmnobo/GemmaVetCare)  
-AI-assisted livestock care system for low-connectivity environments  
-→ Offline-first Android workflows with resilient backend integration  
-→ Provides reliable decision support in constrained field conditions  
+### 🐄 [Gemma VetCare](https://github.com/mninadmnobo/GemmaVetCare)
+AI-assisted farming support system for rural farmers  
+→ Livestock disease diagnosis from cattle images and Bangla symptom descriptions  
+→ AI-based nutrition prediction and feed recommendations, built for low-connectivity environments  
 
 ---
 
 ## 🧩 Core System Projects
- 
-- ⚙️ [Compiler](https://github.com/mninadmnobo/CompilerSessional) — Full compiler pipeline with parsing, semantic analysis, symbol table, and 8086 code generation  
-- 🎨 [Graphics Pipeline](https://github.com/mninadmnobo/Computer-Graphics-Pipeline) — Full rendering pipeline with rasterization, Z-buffering, and ray tracing.
-  
+
+- ⚙️ [Compiler](https://github.com/mninadmnobo/CompilerSessional): full compiler pipeline with lexical, syntax and semantic analysis, symbol tables, and 8086 code generation with peephole optimization  
+- 🎨 [Graphics Pipeline](https://github.com/mninadmnobo/Computer-Graphics-Pipeline): full rendering pipeline with rasterization, Z-buffering, and ray tracing with reflections, shadows and PBR  
+
 ---
 
 ## 🔧 Other Projects
 
-- 🌐 [SkillHub](https://github.com/mninadmnobo/SKILL_HUB) — Coaching / school management system with role-based access and REST API backend  
-- 🌱 [Remote Gardening](https://github.com/mninadmnobo/CSE-316-Microcontroller-and-Microprocessor-Project) — Microcontroller-based system for automated plant monitoring and actuator control  
-- 🌐 [TCP Window Scaling Attack](https://github.com/mninadmnobo/CSE406-Window_Scaling_Attack) — MITM attack simulation on TCP window scaling with packet analysis and protocol manipulation  
-- 🎬 [Movie DB](https://github.com/mninadmnobo/Movie-DataBase-Management-JavaFX) — JavaFX application with structured CRUD-based data management  
+- 🌐 [SkillHub](https://github.com/mninadmnobo/SKILL_HUB): coaching / school management system with role-based access and a REST API backend  
+- 🌱 [Smart Gardening Automation](https://github.com/mninadmnobo/Smart-Gardenning-Automation): Arduino system for automated watering, fertilizer dispensing, shade control and Bluetooth remote operation  
+- 🛡️ [TCP Window Scaling Attack](https://github.com/mninadmnobo/TCP-Window_Scaling_Attack): three-VM simulation of ARP poisoning and TCP window scaling attacks, with defense and Wireshark analysis  
+- 🎬 [Movie DB](https://github.com/mninadmnobo/Movie-DataBase-Management-JavaFX): JavaFX application with structured CRUD-based data management  
 
 ---
 
@@ -124,7 +141,7 @@ AI-assisted livestock care system for low-connectivity environments
 ### 🤖 AI / ML
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" /><br/>
-  PyTorch • TensorFlow
+  PyTorch • TensorFlow • Computer Vision • LLM Engineering • Multi-Agent Systems
 </p>
 
 ### 🗄️ Databases
@@ -135,8 +152,8 @@ AI-assisted livestock care system for low-connectivity environments
 
 ### 🛠️ Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,azure" /><br/>
-  Docker • Linux • Git • Azure
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,azure" /><br/>
+  Docker • Linux • Git • GitHub Actions • Azure
 </p>
 
 ---
@@ -169,15 +186,13 @@ AI-assisted livestock care system for low-connectivity environments
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
+
 ---
 
 ## 📞 Contact Info
 
-- 📧 Professional E-Mail: mninadmnobo@gmail.com  
-- 📧 Academic(BUET) E-Mail: 2005080@ugrad.cse.buet.ac.bd  
-- 📧 Personal E-Mail: ninadnobo@gmail.com  
+- 📧 Email: mninadmnobo@gmail.com  
 - 📞 Phone: +880 1939-444451  
-- 📞 Secondary: +880 1849-285757  
 
 ---
 
